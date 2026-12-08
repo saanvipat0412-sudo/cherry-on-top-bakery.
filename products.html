@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cherry on Top Bakery | Products</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">Cherry on Top Bakery</a>
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Our cakes and brownies</h1>
+                <p>Everything is pre-ordered and delivered in 1-2 days.</p>
+            </div>
+        </section>
+
+        <!-- Product cards -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">What we bake</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <img src="images/bento-cake.png" alt="Round white bento cake topped with strawberries, blueberries, grapes and mango in a takeaway box">
+                        <div class="card-body">
+                            <h3>Bento Cakes</h3>
+                            <p>Mini lunch-box cakes finished in old-school buttercream. Our most loved cake.</p>
+                            <p><span class="price">Inquire for price</span></p>
+                            <a class="card-link" href="contact.html">Inquire now</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/celebration-cake.png" alt="Pastel buttercream celebration cake with a confetti sponge, on a teal cake stand">
+                        <div class="card-body">
+                            <h3>Wedding &amp; Celebration Cakes</h3>
+                            <p>Pastel celebration cakes and wedding cakes made around your requirements. Tell us what you need.</p>
+                            <p><span class="price">Inquire for price</span></p>
+                            <a class="card-link" href="contact.html">Inquire now</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/brownies.png" alt="Stack of four chocolate chip brownies">
+                        <div class="card-body">
+                            <h3>Brownies</h3>
+                            <p>Rich chocolate chip brownies, baked to order.</p>
+                            <p><span class="price">Inquire for price</span></p>
+                            <a class="card-link" href="contact.html">Inquire now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Your Own Bento Box -->
+        <section id="design-your-own" class="section section-alt">
+            <div class="container split">
+                <img class="split-image" src="images/design-your-own.png" alt="Pastel pink, blue and yellow buttercream cake with Happy Birthday piped on top">
+                <div class="split-text">
+                    <h2>Design Your Own Bento Box</h2>
+                    <p>Choose a shape, an icing colour and a flavour. Price: inquire after you send your order.</p>
+
+                    <!-- The form is sent to the bakery's email -->
+                    <form id="bento-form" class="order-form form-box" action="mailto:cherrycakesbangalore@yahoo.com" method="post" enctype="text/plain">
+                        <div class="field">
+                            <label for="bento-name">Your name</label>
+                            <input class="text-input" type="text" id="bento-name" name="name" required minlength="2" maxlength="50">
+                        </div>
+                        <div class="field">
+                            <label for="bento-email">Your email</label>
+                            <input class="text-input" type="email" id="bento-email" name="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="bento-phone">Your phone number</label>
+                            <input class="text-input" type="text" id="bento-phone" name="phone" required minlength="10" maxlength="15">
+                        </div>
+
+                        <p class="field-title">1. Choose a shape</p>
+                        <div class="option-row">
+                            <div class="option">
+                                <input class="choice shape-option" type="radio" id="shape-heart" name="shape" value="Heart" required>
+                                <label for="shape-heart">Heart</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice shape-option" type="radio" id="shape-round" name="shape" value="Round">
+                                <label for="shape-round">Round</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice shape-option" type="radio" id="shape-square" name="shape" value="Square">
+                                <label for="shape-square">Square</label>
+                            </div>
+                        </div>
+
+                        <p class="field-title">2. Choose an icing colour</p>
+                        <div class="option-row">
+                            <div class="option">
+                                <input class="choice icing-option" type="radio" id="icing-red" name="icing" value="Red" required>
+                                <label for="icing-red">Red</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice icing-option" type="radio" id="icing-blue" name="icing" value="Blue">
+                                <label for="icing-blue">Blue</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice icing-option" type="radio" id="icing-yellow" name="icing" value="Yellow">
+                                <label for="icing-yellow">Yellow</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice icing-option" type="radio" id="icing-pastel-pink" name="icing" value="Pastel Pink">
+                                <label for="icing-pastel-pink">Pastel Pink</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice icing-option" type="radio" id="icing-pastel-lavender" name="icing" value="Pastel Lavender">
+                                <label for="icing-pastel-lavender">Pastel Lavender</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice icing-option" type="radio" id="icing-pastel-mint" name="icing" value="Pastel Mint">
+                                <label for="icing-pastel-mint">Pastel Mint</label>
+                            </div>
+                        </div>
+
+                        <p class="field-title">3. Choose a flavour</p>
+                        <div class="option-row">
+                            <div class="option">
+                                <input class="choice flavour-option" type="radio" id="flavour-chocolate" name="flavour" value="Chocolate" required>
+                                <label for="flavour-chocolate">Chocolate</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice flavour-option" type="radio" id="flavour-vanilla" name="flavour" value="Vanilla">
+                                <label for="flavour-vanilla">Vanilla</label>
+                            </div>
+                            <div class="option">
+                                <input class="choice flavour-option" type="radio" id="flavour-red-velvet" name="flavour" value="Red Velvet">
+                                <label for="flavour-red-velvet">Red Velvet</label>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="bento-message">Message on the cake (optional)</label>
+                            <input class="text-input" type="text" id="bento-message" name="cake-message" maxlength="30">
+                        </div>
+
+                        <!-- This line is updated by script.js when a choice is clicked -->
+                        <p id="bento-summary" class="summary-box">Your bento box: not chosen yet</p>
+
+                        <button type="submit" class="cta-button">Send my order</button>
+                        <p class="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Gallery</h2>
+                <div class="gallery">
+                    <img src="images/bento-cake.png" alt="Round white bento cake topped with strawberries, blueberries, grapes and mango in a takeaway box">
+                    <img src="images/celebration-cake.png" alt="Pastel buttercream celebration cake with a confetti sponge, on a teal cake stand">
+                    <img src="images/brownies.png" alt="Stack of four chocolate chip brownies">
+                    <img src="images/design-your-own.png" alt="Pastel pink, blue and yellow buttercream cake with Happy Birthday piped on top">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <p><strong>Cherry on Top Bakery</strong></p>
+                <p>Bannerghatta, Bangalore</p>
+                <p>Email: <a href="mailto:cherrycakesbangalore@yahoo.com">cherrycakesbangalore@yahoo.com</a></p>
+                <p>Phone: [TO REPLACE]</p>
+            </div>
+            <div>
+                <p>Monday to Saturday: 9:00 am to 9:00 pm</p>
+                <p>Latest delivery: 7:00 pm</p>
+                <p>Closed on Sundays</p>
+                <p>&copy; 2026 Cherry on Top Bakery</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky call-to-action button -->
+    <a class="cta-button sticky-cta" href="contact.html">Order now</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
