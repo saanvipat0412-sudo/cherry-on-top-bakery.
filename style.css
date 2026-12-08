@@ -1,0 +1,554 @@
+/* =====================================================
+   Cherry on Top Bakery - style.css
+   COLOUR PALETTE (used everywhere with the same values)
+   Main colour (cherry rose):   #B83F5B  buttons, links, active page
+   Main colour dark (hover):    #9C3049
+   Accent colour (lavender):    #E6DDF7  price tags, borders, summary box
+   Soft pink background:        #FDEAEE  hero, alternate sections
+   Neutral background (cream):  #FFF8F5  page background
+   Soft shadow lavender:        #D9CCF2  card shadows
+   Text dark:                   #3B2A2F  text and footer background
+   White:                       #FFFFFF  cards and navbar
+   ===================================================== */
+
+/* ---------- Base ---------- */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #3B2A2F;
+    background-color: #FFF8F5;
+}
+
+img {
+    display: block;
+}
+
+::selection {
+    background-color: #E6DDF7;
+}
+
+/* ---------- Text ---------- */
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+/* max-width keeps lines around 40-60 characters */
+p {
+    max-width: 480px;
+    margin-bottom: 16px;
+}
+
+a {
+    color: #B83F5B;
+}
+
+.center-text {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.space-top {
+    margin-top: 32px;
+}
+
+/* ---------- Layout helpers ---------- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 48px 0;
+}
+
+.section-alt {
+    background-color: #FDEAEE;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.page-title {
+    background-color: #FDEAEE;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.page-title p {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0;
+}
+
+/* ---------- Navbar (mobile first) ---------- */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: #FFFFFF;
+    border-bottom: 2px solid #E6DDF7;
+}
+
+.nav-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.brand {
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 22px;
+    color: #B83F5B;
+    text-decoration: none;
+}
+
+.menu-toggle {
+    padding: 10px 16px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    color: #3B2A2F;
+    background-color: #E6DDF7;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* The menu links are hidden on mobile until the button is clicked */
+.nav-links {
+    display: none;
+    flex-direction: column;
+    flex-basis: 100%;
+    list-style: none;
+}
+
+.nav-links.open {
+    display: flex;
+}
+
+.nav-links a {
+    display: block;
+    padding: 12px 8px;
+    font-weight: 700;
+    color: #3B2A2F;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #B83F5B;
+}
+
+.nav-links a.active {
+    color: #B83F5B;
+    border-bottom: 3px solid #E6DDF7;
+}
+
+/* ---------- Buttons ---------- */
+.cta-button {
+    display: inline-block;
+    padding: 14px 28px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background-color: #B83F5B;
+    border: none;
+    border-radius: 28px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #9C3049;
+}
+
+.cta-button:active {
+    background-color: #3B2A2F;
+}
+
+/* Second style combined with .cta-button (modularity) */
+.cta-light {
+    color: #3B2A2F;
+    background-color: #E6DDF7;
+}
+
+.cta-light:hover {
+    color: #FFFFFF;
+    background-color: #B83F5B;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+/* Stays on screen while scrolling */
+.sticky-cta {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    box-shadow: 0 4px 12px #D9CCF2;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background-color: #FDEAEE;
+    padding: 40px 0;
+}
+
+.hero-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px #D9CCF2;
+}
+
+/* ---------- Cards ---------- */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px #D9CCF2;
+    transition: box-shadow 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 8px 20px #D9CCF2;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 16px 16px 0 0;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.price {
+    display: inline-block;
+    padding: 4px 12px;
+    font-weight: 700;
+    background-color: #E6DDF7;
+    border-radius: 12px;
+}
+
+.card-link {
+    font-weight: 700;
+}
+
+/* ---------- Image + text sections ---------- */
+.split {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.split-image {
+    width: 100%;
+    max-width: 368px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px #D9CCF2;
+}
+
+/* ---------- Steps and lists ---------- */
+.steps {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    list-style: none;
+}
+
+.steps li {
+    padding: 20px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px #D9CCF2;
+}
+
+.steps p {
+    margin-bottom: 0;
+}
+
+.about-list {
+    max-width: 480px;
+    margin: 0 auto 24px auto;
+    list-style: none;
+}
+
+.about-list li {
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    background-color: #FFFFFF;
+    border-left: 4px solid #B83F5B;
+    border-radius: 8px;
+}
+
+/* ---------- Gallery ---------- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* ---------- Forms ---------- */
+.form-box {
+    padding: 24px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px #D9CCF2;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.field label {
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.text-input {
+    padding: 12px;
+    font-family: inherit;
+    font-size: 16px;
+    color: #3B2A2F;
+    background-color: #FFF8F5;
+    border: 2px solid #E6DDF7;
+    border-radius: 8px;
+    transition: border-color 0.3s;
+}
+
+.text-input:hover {
+    border-color: #B83F5B;
+}
+
+.field-title {
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.option-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border: 2px solid #E6DDF7;
+    border-radius: 24px;
+}
+
+.option:hover {
+    border-color: #B83F5B;
+}
+
+.summary-box {
+    padding: 12px 16px;
+    font-weight: 700;
+    background-color: #E6DDF7;
+    border-radius: 8px;
+}
+
+.form-message {
+    margin-top: 16px;
+    margin-bottom: 0;
+    font-weight: 700;
+    color: #B83F5B;
+}
+
+/* ---------- Table (opening hours) ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #E6DDF7;
+}
+
+th {
+    background-color: #FDEAEE;
+}
+
+/* ---------- Contact page ---------- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    padding: 32px 0 90px 0;
+    color: #FFF8F5;
+    background-color: #3B2A2F;
+}
+
+.footer a {
+    color: #FDEAEE;
+}
+
+.footer-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer p {
+    margin-bottom: 8px;
+}
+
+/* ---------- Tablet and up (768px) ---------- */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .section {
+        padding: 64px 0;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        flex-basis: auto;
+        gap: 16px;
+    }
+
+    .hero {
+        padding: 64px 0;
+    }
+
+    .hero-inner {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero-text {
+        flex: 1;
+    }
+
+    .hero-image {
+        flex: 1;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .split {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .split-image {
+        flex: 1;
+    }
+
+    .split-text {
+        flex: 2;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .gallery img {
+        height: 200px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-grid {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+/* ---------- Large screens (1200px) ---------- */
+@media (min-width: 1200px) {
+    .section {
+        padding: 80px 0;
+    }
+
+    .hero {
+        padding: 80px 0;
+    }
+}
