@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cherry on Top Bakery | Contact</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">Cherry on Top Bakery</a>
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Contact and orders</h1>
+                <p>Send us an inquiry or place an order. We reply by email.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+                <!-- Left side: contact details and hours -->
+                <div>
+                    <h2>Reach us</h2>
+                    <div class="button-row">
+                        <!-- Phone and WhatsApp are not ready yet, so these are placeholders -->
+                        <button type="button" class="cta-button">Call us: [TO REPLACE]</button>
+                        <button type="button" class="cta-button cta-light">WhatsApp: [TO REPLACE]</button>
+                    </div>
+                    <p>Email: <a href="mailto:cherrycakesbangalore@yahoo.com">cherrycakesbangalore@yahoo.com</a></p>
+                    <p>Location: Bannerghatta, Bangalore</p>
+
+                    <h2 class="space-top">Opening hours</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Day</th>
+                                <th>Orders</th>
+                                <th>Latest delivery</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Monday to Saturday</td>
+                                <td>9:00 am to 9:00 pm</td>
+                                <td>7:00 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Sunday</td>
+                                <td colspan="2">Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="space-top">Everything is a pre-order. Delivery takes 1-2 days, depending on how urgent your order is.</p>
+                </div>
+
+                <!-- Right side: inquiry and order form -->
+                <div>
+                    <h2>Send an inquiry or order</h2>
+                    <form id="contact-form" class="order-form form-box" action="mailto:cherrycakesbangalore@yahoo.com" method="post" enctype="text/plain">
+                        <div class="field">
+                            <label for="contact-name">Your name</label>
+                            <input class="text-input" type="text" id="contact-name" name="name" required minlength="2" maxlength="50">
+                        </div>
+                        <div class="field">
+                            <label for="contact-email">Your email</label>
+                            <input class="text-input" type="email" id="contact-email" name="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="contact-phone">Your phone number</label>
+                            <input class="text-input" type="text" id="contact-phone" name="phone" required minlength="10" maxlength="15">
+                        </div>
+
+                        <p class="field-title">What would you like?</p>
+                        <div class="option-row">
+                            <div class="option">
+                                <input type="radio" id="product-bento" name="product" value="Bento Cake" required>
+                                <label for="product-bento">Bento Cake</label>
+                            </div>
+                            <div class="option">
+                                <input type="radio" id="product-celebration" name="product" value="Wedding or Celebration Cake">
+                                <label for="product-celebration">Wedding / Celebration Cake</label>
+                            </div>
+                            <div class="option">
+                                <input type="radio" id="product-brownies" name="product" value="Brownies">
+                                <label for="product-brownies">Brownies</label>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="contact-details">Your requirements (occasion, date, quantity)</label>
+                            <input class="text-input" type="text" id="contact-details" name="details" required minlength="5" maxlength="200">
+                        </div>
+
+                        <button type="submit" class="cta-button">Send inquiry</button>
+                        <p class="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <p><strong>Cherry on Top Bakery</strong></p>
+                <p>Bannerghatta, Bangalore</p>
+                <p>Email: <a href="mailto:cherrycakesbangalore@yahoo.com">cherrycakesbangalore@yahoo.com</a></p>
+                <p>Phone: [TO REPLACE]</p>
+            </div>
+            <div>
+                <p>Monday to Saturday: 9:00 am to 9:00 pm</p>
+                <p>Latest delivery: 7:00 pm</p>
+                <p>Closed on Sundays</p>
+                <p>&copy; 2026 Cherry on Top Bakery</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
